@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f0df">
+  <meta name="description" content="Ashutosh & Nitu — wedding memories, celebrations and family moments.">
+  <title>Ashutosh & Nitu | Wedding Memories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Hind:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="topline"></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Ashutosh and Nitu home">
+      <span class="brand-mark">A<span>♥</span>N</span>
+      <span class="brand-caption">THE WEDDING COLLECTION</span>
+    </a>
+    <nav>
+      <a href="#story" data-en="Our Story" data-hi="हमारी कहानी">Our Story</a>
+      <a href="#albums" data-en="Albums" data-hi="एल्बम">Albums</a>
+      <a href="#share" data-en="Share" data-hi="शेयर करें">Share</a>
+    </nav>
+    <button class="lang-toggle" id="langToggle" type="button" aria-label="Change language">हिंदी</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-ornament ornament-left">✦</div>
+      <div class="hero-inner">
+        <p class="eyebrow" data-en="A CELEBRATION OF LOVE & TOGETHERNESS" data-hi="प्यार और साथ के खूबसूरत सफ़र का जश्न">A CELEBRATION OF LOVE & TOGETHERNESS</p>
+        <div class="hero-rule"><span>❧</span></div>
+        <h1>Ashutosh <em>&</em> Nitu</h1>
+        <p class="hero-subtitle" data-en="Our wedding memories, beautifully gathered in one place." data-hi="हमारी शादी की खूबसूरत यादें, एक ही जगह पर।">Our wedding memories, beautifully gathered in one place.</p>
+        <div class="hero-date"><span>✧</span> 2026 <span>✧</span></div>
+        <a class="gold-button" href="#albums"><span data-en="EXPLORE OUR ALBUMS" data-hi="हमारे एल्बम देखें">EXPLORE OUR ALBUMS</span> <b>↗</b></a>
+      </div>
+      <div class="hero-ornament ornament-right">✦</div>
+      <div class="hero-bottom">❦</div>
+    </section>
+
+    <section class="intro section-wrap" id="story">
+      <p class="section-kicker" data-en="WITH LOVE & GRATITUDE" data-hi="प्यार और आभार के साथ">WITH LOVE & GRATITUDE</p>
+      <h2 data-en="A thousand moments. One beautiful journey." data-hi="हज़ारों पल, एक खूबसूरत सफ़र।">A thousand moments. One beautiful journey.</h2>
+      <p class="intro-copy" data-en="Thank you for being part of our special celebrations. Browse the moments, relive the smiles, and download your favourite photographs." data-hi="हमारे इस खास सफ़र का हिस्सा बनने के लिए आपका धन्यवाद। इन यादों को फिर से देखिए, मुस्कुराइए और अपनी पसंदीदा तस्वीरें डाउनलोड कीजिए।">Thank you for being part of our special celebrations. Browse the moments, relive the smiles, and download your favourite photographs.</p>
+      <div class="names-line"><span></span> ASHUTOSH & NITU <span></span></div>
+    </section>
+
+    <section class="albums-section" id="albums">
+      <div class="section-wrap">
+        <p class="section-kicker" data-en="THE CELEBRATIONS" data-hi="शुभ अवसर">THE CELEBRATIONS</p>
+        <h2 data-en="Our Wedding Albums" data-hi="हमारी शादी के एल्बम">Our Wedding Albums</h2>
+        <p class="section-description" data-en="Choose a celebration to view its photographs." data-hi="तस्वीरें देखने के लिए कोई एक समारोह चुनें।">Choose a celebration to view its photographs.</p>
+        <div class="album-grid" id="albumGrid"></div>
+      </div>
+    </section>
+
+    <section class="share-section section-wrap" id="share">
+      <div class="share-card">
+        <div class="share-flourish">❧</div>
+        <p class="section-kicker" data-en="KEEP THE MEMORIES CLOSE" data-hi="यादों को अपने पास रखें">KEEP THE MEMORIES CLOSE</p>
+        <h2 data-en="Take a little memory home." data-hi="इन यादों को अपने साथ ले जाइए।">Take a little memory home.</h2>
+        <p data-en="Open an album and use its download button for the original photographs. You can also share this gallery link with family and friends." data-hi="एल्बम खोलकर डाउनलोड बटन से ओरिजिनल तस्वीरें डाउनलोड करें। इस गैलरी का लिंक परिवार और दोस्तों के साथ भी साझा कर सकते हैं।">Open an album and use its download button for the original photographs. You can also share this gallery link with family and friends.</p>
+        <button class="outline-button" id="shareButton" type="button" data-en="SHARE THIS GALLERY" data-hi="यह गैलरी शेयर करें">SHARE THIS GALLERY</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-monogram">A<span>♥</span>N</div>
+    <p>Ashutosh & Nitu</p>
+    <small data-en="Made with love · Wedding Memories 2026" data-hi="प्यार से बनाया गया · शादी की यादें 2026">Made with love · Wedding Memories 2026</small>
+  </footer>
+
+  <div class="modal" id="albumModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="Close" data-close>×</button>
+      <p class="section-kicker" id="modalKicker">THE CELEBRATION</p>
+      <h2 id="modalTitle">Album</h2>
+      <p class="modal-description" id="modalDescription"></p>
+      <div class="photo-grid" id="photoGrid"></div>
+      <div class="modal-actions">
+        <a class="gold-button" id="downloadAlbum" href="#" target="_blank" rel="noopener"><span data-en="DOWNLOAD ORIGINAL PHOTOS" data-hi="ओरिजिनल तस्वीरें डाउनलोड करें">DOWNLOAD ORIGINAL PHOTOS</span> ↗</a>
+      </div>
+      <p class="link-note" id="linkNote"></p>
+    </div>
+  </div>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
